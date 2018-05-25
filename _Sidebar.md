@@ -1,3 +1,3 @@
 [[Home]]
-Dokumentation
-Development
+[[Dokumentation]]
+[[Development]]
