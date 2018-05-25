@@ -1,5 +1,4 @@
-[[Home]]
-***
-[[Dokumentation]]
-***
-[[Development]]
+[[Was ist Curriculum]]  
+[[Installation]]  
+[[Curriculum administrieren]]  
+[[Development]]  
