@@ -1,3 +1,3 @@
-Startseite
+[[Home]]
 Dokumentation
 Development
